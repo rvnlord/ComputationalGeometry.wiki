@@ -27,4 +27,4 @@
 * Import Export Data by Dragging and Dropping XML files
 * Support for multi selecting objects on chart as well as in the table
 
-http://ultraimg.com/images/2016/10/04/xQ1g.png
+![](http://ultraimg.com/images/2016/10/04/xQ1g.png)
