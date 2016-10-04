@@ -12,7 +12,7 @@
 * Point Membership Test
 * Ractangular Bounds Intersection Test
 * Segments Intersection Test
-* Closest Pair of Points (Naive, Recirsive, Iterative)
+* Closest Pair of Points (Naive, Recursive, Iterative)
 * Farthest Pair of Points (Shanos)
 * Angle Wise Points Sorting
 * Convex Hull (Graham, Jarvis)
