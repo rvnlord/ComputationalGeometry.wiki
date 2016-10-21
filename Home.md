@@ -17,7 +17,7 @@
 * Angle Wise Points Sorting
 * Convex Hull (Graham, Jarvis)
 * Segments Intersections (Naive, Bentley-Ottmann)
-* Triangulation (Iterative Delanay, Divide and Conquer)
+* Triangulation (Iterative Delaunay, Divide and Conquer)
 * Voronoi Tesselation
 * Test if Point is inside Polygon (Linear Time)
 * Test if Point is inside Convex Polygon (Logarithmic Time)
